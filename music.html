@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist - House Of Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="music music1">🎵</div>
+    <div class="music music2">🎶</div>
+    <div class="music music3">🎼</div>
+    <div class="music music4">🎵</div>
+    <div class="music music5">🎶</div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">House Of Music</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html">Biodata</a></li>
+                <li><a href="index.html">Tentang</a></li>
+                <li><a href="index.html">Alat</a></li>
+                <li><a href="music.html" style="background:rgba(255,255,255,0.15);">Playlist</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="playlist-wrapper">
+
+
+        <h1>Playlist Spotify 🎵</h1>
+        <p class="subtitle">Klik lagu untuk memutar ▶</p>
+
+        <div class="tab-bar">
+            <button class="tab-btn active" onclick="switchGenre('pop', this)">Pop</button>
+            <button class="tab-btn" onclick="switchGenre('jazz', this)">Jazz</button>
+            <button class="tab-btn" onclick="switchGenre('rock', this)">Rock</button>
+            <button class="tab-btn" onclick="switchGenre('dangdut', this)">Pop Dangdut</button>
+        </div>
+
+        <div id="genre-pop" class="genre-list active">
+            <div class="song-item" onclick="openPlayer('Cukup Dewasa','Wijaya 80','Pop')">
+                <span class="song-num">1</span>
+                <div class="song-thumb"><img src="asset/thumbnail/cukup dewasa.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎵'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Cukup Dewasa</div>
+                    <div class="song-artist">Wijaya 80</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Risalah Hati','Dewa 19','Pop')">
+                <span class="song-num">2</span>
+                <div class="song-thumb"><img src="asset/thumbnail/risalah-hati.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎵'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Risalah Hati</div>
+                    <div class="song-artist">Dewa 19</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Separuh Aku','Noah','Pop')">
+                <span class="song-num">3</span>
+                <div class="song-thumb"><img src="asset/thumbnail/separuh aku.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎵'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Separuh Aku</div>
+                    <div class="song-artist">Noah</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Dan','Sheila On 7','Pop')">
+                <span class="song-num">4</span>
+                <div class="song-thumb"><img src="asset/thumbnail/dan.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎵'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Dan</div>
+                    <div class="song-artist">Sheila On 7</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item"
+                onclick="openPlayer('Bulan Bintang, Garis Menyilang','Wijaya 80','Pop')">
+                <span class="song-num">5</span>
+                <div class="song-thumb"><img src="asset/thumbnail/bulan bintang, garis menyilang.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎵'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Bulan Bintang, Garis Menyilang</div>
+                    <div class="song-artist">Wijaya 80</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+        </div>
+
+        <div id="genre-jazz" class="genre-list">
+            <div class="song-item" onclick="openPlayer('Soulmate','Kahitna','Jazz')">
+                <span class="song-num">1</span>
+                <div class="song-thumb"><img src="asset/thumbnail/soulmate.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎷'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Soulmate</div>
+                    <div class="song-artist">Kahitna</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Tak Sebebas Merpati','Kahitna','Jazz')">
+                <span class="song-num">2</span>
+                <div class="song-thumb"><img src="asset/thumbnail/tak sebebas merpati.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎷'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Tak Sebebas Merpati</div>
+                    <div class="song-artist">Kahitna</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Cantik','Kahitna','Jazz')">
+                <span class="song-num">3</span>
+                <div class="song-thumb"><img src="asset/thumbnail/cantik.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎷'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Cantik</div>
+                    <div class="song-artist">Kahitna</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item"
+                onclick="openPlayer('Senja Teduh Pelita','MALIQ & D\'Essentials','Jazz')">
+                <span class="song-num">4</span>
+                <div class="song-thumb"><img src="asset/thumbnail/senja teduh pelita.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎷'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Senja Teduh Pelita</div>
+                    <div class="song-artist">MALIQ & D'Essentials</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Sedari Dulu','Tompi','Jazz')">
+                <span class="song-num">5</span>
+                <div class="song-thumb"><img src="asset/thumbnail/sedari dulu.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎷'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Sedari Dulu</div>
+                    <div class="song-artist">Tompi</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+        </div>
+
+        <div id="genre-rock" class="genre-list">
+            <div class="song-item" onclick="openPlayer('Pelan-Pelan Saja','Kotak','Rock')">
+                <span class="song-num">1</span>
+                <div class="song-thumb"><img src="asset/thumbnail/pelan pelan saja.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎸'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Pelan-Pelan Saja</div>
+                    <div class="song-artist">Kotak</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Pupus','Dewa 19','Rock')">
+                <span class="song-num">2</span>
+                <div class="song-thumb"><img src="asset/thumbnail/pupus.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎸'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Pupus</div>
+                    <div class="song-artist">Dewa 19</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Serana','For Revenge','Rock')">
+                <span class="song-num">3</span>
+                <div class="song-thumb"><img src="asset/thumbnail/serana.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎸'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Serana</div>
+                    <div class="song-artist">For Revenge</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Arjuna','Dewa 19','Rock')">
+                <span class="song-num">4</span>
+                <div class="song-thumb"><img src="asset/thumbnail/arjuna.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎸'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Arjuna</div>
+                    <div class="song-artist">Dewa 19</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Duka','Last Child','Rock')">
+                <span class="song-num">5</span>
+                <div class="song-thumb"><img src="asset/thumbnail/duka.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎸'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Duka</div>
+                    <div class="song-artist">Last Child</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+        </div>
+
+        <div id="genre-dangdut" class="genre-list">
+            <div class="song-item" onclick="openPlayer('Tamu Undangan','Lavora','Pop Dangdut')">
+                <span class="song-num">1</span>
+                <div class="song-thumb"><img src="asset/thumbnail/tamu undangan.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎤'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Tamu Undangan</div>
+                    <div class="song-artist">Lavora</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Rasah Bali 2','Lavora','Pop Dangdut')">
+                <span class="song-num">2</span>
+                <div class="song-thumb"><img src="asset/thumbnail/rasah bali 2.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎤'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Rasah Bali 2</div>
+                    <div class="song-artist">Lavora</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Sinarengan','Denny Caknan','Pop Dangdut')">
+                <span class="song-num">3</span>
+                <div class="song-thumb"><img src="asset/thumbnail/sinarengan.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎤'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Sinarengan</div>
+                    <div class="song-artist">Denny Caknan</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Menepi','Guyon Waton','Pop Dangdut')">
+                <span class="song-num">4</span>
+                <div class="song-thumb"><img src="asset/thumbnail/menepi.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎤'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Menepi</div>
+                    <div class="song-artist">Guyon Waton</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+            <div class="song-item" onclick="openPlayer('Sikep','Ndarboy Genk','Pop Dangdut')">
+                <span class="song-num">5</span>
+                <div class="song-thumb"><img src="asset/thumbnail/sikep.png"
+                        onerror="this.style.display='none';this.parentElement.innerHTML='🎤'" alt=""></div>
+                <div class="song-info">
+                    <div class="song-title">Sikep</div>
+                    <div class="song-artist">Ndarboy Genk</div>
+                </div>
+                <i class="play-icon"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="iphone-overlay" id="iphoneOverlay" onclick="closeOnOverlay(event)">
+        <div class="iphone-sheet" id="iphoneSheet">
+
+            <button class="sheet-close" onclick="closePlayer()">✕</button>
+            <div class="sheet-handle"></div>
+
+            <div class="sheet-art-wrap">
+                <div class="sheet-art" id="sheetArt">
+                    <div id="ytEmbedWrap" style="display:none;"></div>
+                    <span class="art-emoji" id="artEmoji">🎵</span>
+                </div>
+            </div>
+
+            <div class="sheet-meta">
+                <div class="sheet-meta-left">
+                    <h2 id="sheetTitle">Judul Lagu</h2>
+                    <p id="sheetArtist">Artis</p>
+                </div>
+                <button class="sheet-heart" id="heartBtn" onclick="toggleLike()">♡</button>
+            </div>
+
+            <span class="sheet-genre-badge" id="sheetGenre">Genre</span>
+
+            <div class="sheet-progress-wrap">
+                <div class="sheet-progress-bar" id="progressBar" onmousedown="seekStart(event)"
+                    ontouchstart="seekTouchStart(event)">
+                    <div class="sheet-progress-fill" id="progressFill"></div>
+                </div>
+                <div class="sheet-time-row">
+                    <span id="timeElapsed">0:00</span>
+                    <span id="timeDuration">—</span>
+                </div>
+            </div>
+
+            <div class="sheet-controls">
+                <button class="ctrl-btn" onclick="prevSong()" title="Sebelumnya">⏮</button>
+                <button class="ctrl-btn play-pause" id="playPauseBtn" onclick="togglePlay()">▶</button>
+                <button class="ctrl-btn" onclick="nextSong()" title="Berikutnya">⏭</button>
+            </div>
+
+            <div class="sheet-volume-row">
+                <span>🔈</span>
+                <input type="range" id="volumeSlider" min="0" max="100" value="80" oninput="setVolume(this.value)">
+                <span>🔊</span>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <script src='javascript.js'></script>
+
+</body>
+
+</html>
